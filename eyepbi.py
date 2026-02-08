@@ -36,7 +36,7 @@ def logo():
   
 
 def fake_password():
-    return f"ZKAFB149F2"
+    return f"SARAPMOZK$21;"
 
 def get_temp_email():
     name = faker.first_name()
@@ -225,4 +225,5 @@ def main():
     print(Panel(f"{G}[{Y}✓{G}]{W} TOTAL SUCCESS: {G}{live}\n{G}[{Y}✓{G}]{W} FAILED/CHECKPOINT: {R}{cp}",border_style="bold green"))
 
 if __name__ == "__main__":
+
     main()
