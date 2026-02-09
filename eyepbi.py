@@ -9,7 +9,7 @@ from rich.panel import Panel
 from rich.console import Console
 from rich.prompt import Prompt
 ua = UserAgent()
-faker = Faker()
+faker = Faker('fil_PH')
 console=Console()
 live = 0
 cp = 0
@@ -227,3 +227,4 @@ def main():
 if __name__ == "__main__":
 
     main()
+
